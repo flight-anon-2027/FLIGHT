@@ -1,0 +1,72 @@
+# Frozen Biophysical & Optimization Defaults for FLIGHT (Suites E1-E8)
+# Reference: FLIGHT_Technical_Report.pdf (Sections 1-2)
+
+substrate:
+  flywire_version: "v783"
+  flywire_zenodo_doi: "10.5281/zenodo.10676866"
+  flywire_proofread_neurons: 139248
+  flywire_total_synapses: 54492922
+  flyvis_optic_cell_types: 65
+  flyvis_column_synapses: 8087.25
+  flyvis_center_synapses: 3830.37
+  flyvis_surround_synapses: 4256.89
+  compiled_populations_N: 384
+  compiled_mapped_neurons: 23343
+  compiled_directed_edges_E: 9762
+  compiled_wiring_density: 0.0662028
+  compiled_synapses: 3680323
+  excitatory_populations: 272
+  inhibitory_populations: 112
+  glutamatergic_shunt_populations: 41
+  neuromodulatory_dan_populations: 61
+  maslov_sneppen_rewires: 20
+  maslov_sneppen_swaps_per_edge: 8
+
+dscc:
+  gamma_s: 0.45
+  w_inter: 0.85
+  w_intra: 0.55
+  g_0: 1.65
+  g_min: 0.80
+  g_max: 1.20
+  epsilon_theta: 0.20
+  gamma_EI_bounds: [0.30, 2.50]
+  beta_max: 0.50
+
+hmtd:
+  weber_fechner:
+    c_WF: 0.35
+    eps_WF: 0.08
+  chromatic_shunting:
+    c_0: 0.85
+    c_chr: 0.15
+    eps_chr: 0.12
+  compartment_leak_bounds:
+    optic_sensory_c0: [0.65, 0.88]
+    central_complex_c1: [0.22, 0.40]
+    mushroom_body_kc_c2: [0.04, 0.11]
+    descending_out_c3: [0.38, 0.58]
+  rho_KC: 0.12
+  c_APL: 0.65
+  K_rec: 6
+
+dtep:
+  mbon_compartments_M: 64
+  kappa_DA: 0.50
+  eta_bounds: [0.01, 0.75]
+  K_tasks: 5
+  lambda_Omega: 0.92
+  tau_cos: 12.00
+  lambda_cons: 35.00
+  gamma_KC: 0.0150
+  gamma_LH: 0.0150
+  gamma_Out: 0.0100
+  lambda_proto: 2.50
+  lambda_LTM: 1.80
+
+optimization:
+  optimizer: "AdamW"
+  lr: 0.002
+  weight_decay: 0.0001
+  lr_schedule: "cosine"
+  seeds: [42, 137, 2027]

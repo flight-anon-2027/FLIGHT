@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+venv/
+data/raw/
+data/datasets/
+results/.cache/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
